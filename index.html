@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AGRO AI – Your intelligent agriculture companion for crop recommendations, soil analysis, fertilizers, irrigation, and plant disease guidance." />
+  <title>AGRO AI – Smart Agriculture Assistant</title>
+
+  <!-- Google Fonts: Inter, Poppins, Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 Free -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════ LOADING SCREEN ═══════════ -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-icon"><i class="fa-solid fa-leaf"></i></div>
+      <span class="loader-brand">AGRO AI</span>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="AGRO AI Home">
+        <span class="logo-mark"><i class="fa-solid fa-leaf"></i></span>
+        <span>AGRO&nbsp;AI</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#chatbot">Assistant</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav-mobile-cta">
+            <a href="#chatbot" class="nav-cta">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+          </li>
+        </ul>
+      </nav>
+
+      <a href="#chatbot" class="nav-cta nav-cta--desktop">
+        Get Started <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════ HERO SECTION ═══════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow--1"></div>
+    <div class="hero-glow hero-glow--2"></div>
+    <div class="hero-glow hero-glow--3"></div>
+
+    <!-- Subtle Floating Agricultural Icons -->
+    <div class="floating-agri-icons" aria-hidden="true">
+      <i class="fa-solid fa-seedling agri-float agri-float--1"></i>
+      <i class="fa-solid fa-wheat-awn agri-float agri-float--2"></i>
+      <i class="fa-solid fa-droplet agri-float agri-float--3"></i>
+      <i class="fa-solid fa-leaf agri-float agri-float--4"></i>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <span class="badge-pulse"></span>
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          Smart Agriculture Companion
+        </div>
+
+        <h1 class="hero-title">
+          SMART FARMING.<br />
+          <span class="gradient-text">SMARTER FUTURE.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Your intelligent agriculture companion. Get instant insights about crops, soil, fertilizers, irrigation, and plant diseases.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#chatbot" class="btn btn-primary">
+            <i class="fa-solid fa-comments"></i> Start Chatting
+          </a>
+          <a href="#features" class="btn btn-outline">
+            <i class="fa-solid fa-layer-group"></i> Explore Features
+          </a>
+        </div>
+
+        <div class="hero-highlights">
+          <div class="highlight-pill">
+            <span class="pill-value">6 Core Pillars</span>
+            <span class="pill-label">Crops, Soil, Water &amp; Care</span>
+          </div>
+          <div class="highlight-pill">
+            <span class="pill-value">Voice + Text</span>
+            <span class="pill-label">Web Speech &amp; Instant Input</span>
+          </div>
+          <div class="highlight-pill">
+            <span class="pill-value">Demo KB</span>
+            <span class="pill-label">Curated Sample Guidance</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal--delay-1">
+        <div class="hero-illustration">
+          <div class="hero-hud-ring hero-hud-ring--outer"></div>
+          <div class="hero-hud-ring hero-hud-ring--inner"></div>
+
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/hero-smart-farm.jpg"
+              alt="Futuristic smart agriculture crop fields with precision drone scanning and glowing green technology nodes"
+              class="hero-farm-img"
+            />
+            <div class="hero-scanline" aria-hidden="true"></div>
+            <div class="hero-image-vignette" aria-hidden="true"></div>
+          </div>
+
+          <!-- Floating Information Badges -->
+          <div class="floating-badge badge-1">
+            <span class="badge-icon"><i class="fa-solid fa-seedling"></i></span>
+            <span>Smart Crop Assistant</span>
+          </div>
+          <div class="floating-badge badge-2">
+            <span class="badge-icon"><i class="fa-solid fa-robot"></i></span>
+            <span>AI Agriculture Support</span>
+          </div>
+          <div class="floating-badge badge-3">
+            <span class="badge-icon"><i class="fa-solid fa-leaf"></i></span>
+            <span>Sustainable Farming</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ INPUT TOGGLE SECTION ═══════════ -->
+  <section class="input-toggle-section" id="input-toggle">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Interactive Input</span>
+        <h2>What would you like to <span class="gradient-text">explore?</span></h2>
+        <p>Switch seamlessly between typing your farming question or speaking directly using your microphone.</p>
+      </div>
+
+      <div class="toggle-wrapper reveal reveal--delay-1">
+        <div class="toggle-container">
+          <!-- Mode Toggle Switch with Glowing Lime-Green Indicator -->
+          <div class="toggle-header">
+            <div class="toggle-labels" role="tablist" aria-label="Input mode selector">
+              <button type="button" class="toggle-label active" id="textTabBtn" data-mode="text" role="tab" aria-selected="true">
+                <i class="fa-solid fa-keyboard"></i> Text Input
+              </button>
+
+              <button type="button" class="toggle-switch" id="inputToggle" role="switch" aria-checked="false" aria-label="Toggle between Text Input and Voice Input">
+                <span class="toggle-track-glow"></span>
+                <span class="toggle-knob"></span>
+              </button>
+
+              <button type="button" class="toggle-label" id="voiceTabBtn" data-mode="voice" role="tab" aria-selected="false">
+                <i class="fa-solid fa-microphone"></i> Voice Input
+              </button>
+            </div>
+          </div>
+
+          <div class="input-modes">
+            <!-- MODE 1: TEXT INPUT -->
+            <div class="input-mode text-mode active" id="textMode" role="tabpanel">
+              <div class="text-input-wrapper">
+                <i class="fa-solid fa-magnifying-glass input-icon"></i>
+                <input
+                  type="text"
+                  class="text-input"
+                  id="heroTextInput"
+                  placeholder="Ask anything about agriculture..."
+                  aria-label="Ask anything about agriculture"
+                />
+                <button type="button" class="input-send-btn" id="heroSendBtn" aria-label="Ask AGRO AI">
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </div>
+              <div class="input-suggestions">
+                <button type="button" class="suggestion-chip" data-query="Which crop is suitable for black soil?">🌾 Best crops for black soil</button>
+                <button type="button" class="suggestion-chip" data-query="How can I improve soil fertility?">🧪 Improve soil fertility</button>
+                <button type="button" class="suggestion-chip" data-query="What is organic farming?">🍃 What is organic farming?</button>
+                <button type="button" class="suggestion-chip" data-query="How often should I irrigate crops?">💧 Irrigation frequency</button>
+              </div>
+            </div>
+
+            <!-- MODE 2: VOICE INPUT -->
+            <div class="input-mode voice-mode" id="voiceMode" role="tabpanel">
+              <div class="voice-controls">
+                <button type="button" class="voice-btn" id="voiceBtn" aria-label="Tap to speak">
+                  <span class="voice-rings" aria-hidden="true">
+                    <span class="ring ring-1"></span>
+                    <span class="ring ring-2"></span>
+                    <span class="ring ring-3"></span>
+                  </span>
+                  <i class="fa-solid fa-microphone"></i>
+                </button>
+                <p class="voice-status" id="voiceStatus">Tap to speak</p>
+              </div>
+
+              <!-- Recognized speech displays directly inside the input field -->
+              <div class="text-input-wrapper voice-result-wrapper">
+                <i class="fa-solid fa-microphone-lines input-icon"></i>
+                <input
+                  type="text"
+                  class="text-input"
+                  id="voiceResultInput"
+                  placeholder="Recognized speech will appear here..."
+                  aria-label="Recognized speech text"
+                />
+                <button type="button" class="input-send-btn" id="voiceSendBtn" aria-label="Send recognized question">
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ AGRICULTURE FEATURE CARDS ═══════════ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fa-solid fa-layer-group"></i> Capabilities</span>
+        <h2>Everything You Need for <span class="gradient-text">Smart Farming</span></h2>
+        <p>Explore six core agricultural domains designed to guide everyday crop and field decisions.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card reveal" style="--accent:#C6FF00">
+          <div class="feature-icon">
+            <i class="fa-solid fa-wheat-awn"></i>
+          </div>
+          <h3>Crop Recommendation</h3>
+          <p>Discover suitable crops based on soil and climate.</p>
+          <a href="#chatbot" class="feature-link" data-query="Which crop is suitable for black soil?">
+            Explore <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="feature-card reveal reveal--delay-1" style="--accent:#FF8A35">
+          <div class="feature-icon">
+            <i class="fa-solid fa-flask-vial"></i>
+          </div>
+          <h3>Soil Analysis</h3>
+          <p>Understand soil characteristics and nutrient requirements.</p>
+          <a href="#chatbot" class="feature-link" data-query="How can I improve soil fertility?">
+            Explore <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="feature-card reveal reveal--delay-2" style="--accent:#35C5FF">
+          <div class="feature-icon">
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <h3>Fertilizer Guide</h3>
+          <p>Learn about organic and inorganic fertilizers.</p>
+          <a href="#chatbot" class="feature-link" data-query="Suggest organic and inorganic fertilizers">
+            Explore <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="feature-card reveal" style="--accent:#A78BFA">
+          <div class="feature-icon">
+            <i class="fa-solid fa-shield-virus"></i>
+          </div>
+          <h3>Plant Disease</h3>
+          <p>Learn about common crop diseases and prevention.</p>
+          <a href="#chatbot" class="feature-link" data-query="How do I control plant diseases?">
+            Explore <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="feature-card reveal reveal--delay-1" style="--accent:#39FF88">
+          <div class="feature-icon">
+            <i class="fa-solid fa-droplet"></i>
+          </div>
+          <h3>Smart Irrigation</h3>
+          <p>Explore efficient irrigation methods.</p>
+          <a href="#chatbot" class="feature-link" data-query="How often should I irrigate crops?">
+            Explore <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="feature-card reveal reveal--delay-2" style="--accent:#FF8A35">
+          <div class="feature-icon">
+            <i class="fa-solid fa-bug"></i>
+          </div>
+          <h3>Pest Management</h3>
+          <p>Discover integrated pest management techniques.</p>
+          <a href="#chatbot" class="feature-link" data-query="How to manage crop pests with IPM?">
+            Explore <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CHATBOT INTERFACE ═══════════ -->
+  <section class="chatbot-section" id="chatbot">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fa-solid fa-comments"></i> Interactive Assistant</span>
+        <h2>Chat with <span class="gradient-text">AGRO AI ASSISTANT</span></h2>
+        <p>Instant sample responses from our curated agriculture knowledge base.</p>
+      </div>
+
+      <div class="chatbot-container reveal reveal--delay-1">
+        <!-- Left Sidebar -->
+        <aside class="chat-sidebar" id="chatSidebar" aria-label="Chatbot navigation">
+          <div class="sidebar-header">
+            <div class="sidebar-logo">
+              <i class="fa-solid fa-leaf"></i>
+              <span>AGRO AI</span>
+            </div>
+            <button type="button" class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <button type="button" class="new-chat-btn" id="newChatBtn">
+            <i class="fa-solid fa-plus"></i> New Chat
+          </button>
+
+          <div class="sidebar-section">
+            <h4>Recent Conversations</h4>
+            <ul class="sidebar-list" id="recentChats">
+              <li class="sidebar-item active" data-chat-id="default">
+                <i class="fa-solid fa-message"></i>
+                <span>New Consultation</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sidebar-section">
+            <h4>Agriculture Guides</h4>
+            <ul class="sidebar-list">
+              <li class="sidebar-item" data-query="Which crop is suitable for black soil?">
+                <i class="fa-solid fa-wheat-awn"></i>
+                <span>Crop Information</span>
+              </li>
+              <li class="sidebar-item" data-query="How do I control plant diseases?">
+                <i class="fa-solid fa-shield-virus"></i>
+                <span>Disease Detection</span>
+              </li>
+              <li class="sidebar-item" data-query="Suggest organic and inorganic fertilizers">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span>Fertilizer Guide</span>
+              </li>
+              <li class="sidebar-item" data-query="How often should I irrigate crops?">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Irrigation Guide</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sidebar-footer">
+            <button type="button" class="sidebar-item" id="settingsBtn">
+              <i class="fa-solid fa-gear"></i>
+              <span>Settings</span>
+            </button>
+            <button type="button" class="sidebar-item" id="clearChatBtn">
+              <i class="fa-solid fa-trash-can"></i>
+              <span>Clear Chat</span>
+            </button>
+          </div>
+        </aside>
+
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main">
+          <div class="chat-header">
+            <button type="button" class="sidebar-toggle-btn" id="sidebarToggle" aria-label="Open chat menu">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="chat-header-info">
+              <h3>AGRO AI ASSISTANT</h3>
+              <span class="chat-status">
+                <span class="status-dot"></span> Sample Knowledge Base (Demo Mode)
+              </span>
+            </div>
+            <div class="chat-header-actions">
+              <button type="button" class="chat-action-btn" id="chatSettingsBtn" aria-label="Assistant settings" title="Settings">
+                <i class="fa-solid fa-gear"></i>
+              </button>
+              <button type="button" class="chat-clear-btn" id="chatClearBtn" aria-label="Clear chat" title="Clear chat">
+                <i class="fa-solid fa-rotate-right"></i> <span>Clear</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="chat-messages" id="chatMessages" aria-live="polite">
+            <!-- Chat Welcome Screen -->
+            <div class="chat-welcome" id="chatWelcome">
+              <div class="welcome-icon">
+                <i class="fa-solid fa-seedling"></i>
+              </div>
+              <h2>Hello, Farmer! 🌱</h2>
+              <p>I'm your AI agriculture assistant. Ask me anything about farming.</p>
+
+              <div class="welcome-cards">
+                <button type="button" class="welcome-card" data-query="Which crop is suitable for black soil?">
+                  <span class="welcome-card-icon">🌾</span>
+                  <span class="welcome-card-title">Crop Recommendation</span>
+                  <span class="welcome-card-desc">Suitable crops for your soil &amp; climate</span>
+                </button>
+                <button type="button" class="welcome-card" data-query="Suggest organic and inorganic fertilizers">
+                  <span class="welcome-card-icon">🧪</span>
+                  <span class="welcome-card-title">Fertilizer Suggestions</span>
+                  <span class="welcome-card-desc">Balanced nutrition &amp; soil fertility</span>
+                </button>
+                <button type="button" class="welcome-card" data-query="How often should I irrigate crops?">
+                  <span class="welcome-card-icon">💧</span>
+                  <span class="welcome-card-title">Irrigation Management</span>
+                  <span class="welcome-card-desc">Smart watering schedules &amp; drip tips</span>
+                </button>
+                <button type="button" class="welcome-card" data-query="How do I control plant diseases?">
+                  <span class="welcome-card-icon">🍃</span>
+                  <span class="welcome-card-title">Plant Disease Information</span>
+                  <span class="welcome-card-desc">Symptoms, hygiene &amp; prevention</span>
+                </button>
+              </div>
+
+              <p class="welcome-disclaimer">
+                <i class="fa-solid fa-circle-info"></i>
+                Sample knowledge-base demo: answers are predefined examples, not live AI-generated or professional agronomic advice.
+              </p>
+            </div>
+          </div>
+
+          <div class="chat-input-area">
+            <div class="chat-input-wrapper">
+              <button type="button" class="chat-attach-btn" id="chatAttachBtn" aria-label="Attach file" title="Attachment preview (visual only)">
+                <i class="fa-solid fa-paperclip"></i>
+              </button>
+              <input
+                type="text"
+                class="chat-input"
+                id="chatInput"
+                placeholder="Type your farming question here..."
+                aria-label="Type your farming question"
+              />
+              <button type="button" class="chat-mic-btn" id="chatMicBtn" aria-label="Voice input" title="Speak your question">
+                <i class="fa-solid fa-microphone"></i>
+              </button>
+              <button type="button" class="chat-send-btn" id="chatSendBtn" aria-label="Send message">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ABOUT SECTION ═══════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-image-wrapper">
+            <img
+              src="assets/images/about-smart-agri.jpg"
+              alt="Healthy green seedlings growing in dark soil with precision hydration and root sensor light overlays"
+              class="about-img"
+            />
+            <div class="about-img-badge about-img-badge--top">
+              <i class="fa-solid fa-droplet"></i>
+              <span>Hydration &amp; Soil Focus</span>
+            </div>
+            <div class="about-img-badge about-img-badge--bottom">
+              <i class="fa-solid fa-leaf"></i>
+              <span>Eco-First Guidance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal reveal--delay-1">
+          <span class="section-tag"><i class="fa-solid fa-circle-info"></i> About AGRO AI</span>
+          <h2>Technology Meets <span class="gradient-text">Agriculture.</span></h2>
+          <p class="about-desc">
+            AGRO AI is designed to make agricultural knowledge accessible through an intelligent digital assistant. Our goal is to help farmers make informed decisions and support sustainable farming practices.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon" style="--accent:#C6FF00">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div>
+                <h4>Structured Agricultural Knowledge</h4>
+                <p>Clear guidance covering crops, soil fertility, balanced nutrition, and disease prevention.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon" style="--accent:#39FF88">
+                <i class="fa-solid fa-earth-americas"></i>
+              </div>
+              <div>
+                <h4>Sustainable Farming Focus</h4>
+                <p>Promoting organic inputs, water conservation, and integrated pest management.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon" style="--accent:#35C5FF">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <h4>API-Ready Architecture</h4>
+                <p>Built with a modular frontend service layer ready to connect to live AI and backend APIs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT SECTION ═══════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fa-solid fa-envelope"></i> Contact</span>
+        <h2>Get in <span class="gradient-text">Touch</span></h2>
+        <p>Have questions, partnership ideas, or feedback about AGRO AI? Reach out anytime.</p>
+      </div>
+
+      <div class="contact-grid reveal reveal--delay-1">
+        <a href="mailto:hello@agroai.example" class="contact-card">
+          <div class="contact-icon" style="--accent:#C6FF00"><i class="fa-solid fa-envelope"></i></div>
+          <h4>Email</h4>
+          <p>hello@agroai.example</p>
+        </a>
+        <a href="tel:+1800247624" class="contact-card">
+          <div class="contact-icon" style="--accent:#35C5FF"><i class="fa-solid fa-phone"></i></div>
+          <h4>Phone</h4>
+          <p>+1 (800) AGRO-AI</p>
+        </a>
+        <div class="contact-card">
+          <div class="contact-icon" style="--accent:#A78BFA"><i class="fa-solid fa-location-dot"></i></div>
+          <h4>Location</h4>
+          <p>AgriTech Innovation Hub</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <i class="fa-solid fa-leaf"></i>
+            <span>AGRO AI</span>
+          </a>
+          <p>Your intelligent agriculture companion. Making smart, sustainable farming knowledge accessible everywhere.</p>
+          <div class="footer-socials">
+            <a href="#contact" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#contact" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#contact" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#input-toggle">Voice &amp; Text Input</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Features</h4>
+          <ul>
+            <li><a href="#chatbot" class="feature-link" data-query="Which crop is suitable for black soil?">Crop Recommendation</a></li>
+            <li><a href="#chatbot" class="feature-link" data-query="How can I improve soil fertility?">Soil Analysis</a></li>
+            <li><a href="#chatbot" class="feature-link" data-query="Suggest organic and inorganic fertilizers">Fertilizer Guide</a></li>
+            <li><a href="#chatbot" class="feature-link" data-query="How do I control plant diseases?">Plant Disease</a></li>
+            <li><a href="#chatbot" class="feature-link" data-query="How often should I irrigate crops?">Smart Irrigation</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><a href="mailto:hello@agroai.example">hello@agroai.example</a></li>
+            <li><a href="tel:+1800247624">+1 (800) AGRO-AI</a></li>
+            <li><a href="#contact">AgriTech Innovation Hub</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AGRO AI. All rights reserved.</p>
+        <p>Built for smart &amp; sustainable farming.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════ SETTINGS MODAL ═══════════ -->
+  <div class="modal-overlay" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="settingsTitle"><i class="fa-solid fa-gear"></i> Assistant Settings</h3>
+        <button type="button" class="modal-close" id="settingsClose" aria-label="Close settings">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="setting-row">
+          <div>
+            <strong>Response Engine</strong>
+            <p>Currently running in local Sample Knowledge Base mode (predefined answers).</p>
+          </div>
+          <span class="status-pill">Sample KB</span>
+        </div>
+
+        <div class="setting-row">
+          <label for="voiceLangSelect">
+            <strong>Voice Recognition Language</strong>
+            <p>Select language for Web Speech API microphone input.</p>
+          </label>
+          <select id="voiceLangSelect" class="setting-select">
+            <option value="en-US">English (US)</option>
+            <option value="en-IN">English (India)</option>
+            <option value="en-GB">English (UK)</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="autoSendVoiceToggle">
+            <strong>Auto-send Voice Input</strong>
+            <p>Keep off to review recognized speech in the input field before sending.</p>
+          </label>
+          <input type="checkbox" id="autoSendVoiceToggle" class="setting-checkbox" />
+        </div>
+
+        <div class="setting-row setting-row--stack">
+          <label for="apiEndpointInput">
+            <strong>Future AI Backend Endpoint (Optional)</strong>
+            <p>Architecture placeholder for future REST API integration. Leave blank for Sample KB mode.</p>
+          </label>
+          <input type="url" id="apiEndpointInput" class="setting-input" placeholder="https://api.yourdomain.com/v1/agro-chat" />
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" id="resetSettingsBtn">Reset</button>
+        <button type="button" class="btn btn-primary btn-sm" id="saveSettingsBtn">Save Preferences</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
